@@ -101,7 +101,7 @@ MeetStream download links now use the bot's transcript too, with speaker names, 
 MEETSTREAM_API_KEY=demo MEETSTREAM_BASE_URL=http://127.0.0.1:8765/api/v1 .venv/bin/uvicorn contentfactory.api:app
 ```
 
-Then paste `https://zoom.us/j/8812345678` (two recordings of that meeting; the newest is used) or `https://meet.google.com/abc-defg-hij` (the bot is still in the meeting, so it's refused with the reason). Stop it before using your real account.
+Then paste `https://zoom.us/j/8812345678` (two recordings of that meeting; the newest is used) or `https://meet.google.com/qhv-rnzw-ktp` (the bot is still in the meeting, so it's refused with the reason). Stop it before using your real account.
 
 **For good video clips, the bot must have recorded video,** and for a transcript it needs a post-call transcription provider. MeetStream's REST API records video by default, but bots created through their MCP server are audio-only unless you ask for video. See [MEETSTREAM.md](MEETSTREAM.md#setting-up-bots-for-the-content-factory) for the recommended bot settings.
 
