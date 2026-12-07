@@ -12,7 +12,7 @@ Paste any of these into the dashboard's link box, the API's `source.link`, or th
 |---|---|---|
 | A bot id | `5b6c7d8e-1f2a-4b3c-9d4e-5f6a7b8c9d0e` | Checked with `GET /bots/{id}/detail`, then used |
 | A MeetStream link | `https://app.meetstream.ai/…/5b6c7d8e-1f2a-…` (dashboard, API or any `*.meetstream.ai` URL) | The bot id is taken from the URL, then checked the same way |
-| The meeting's own link | `https://zoom.us/j/8812345678?pwd=…`, `https://meet.google.com/abc-defg-hij`, a Teams join link | The app finds the bot MeetStream sent to that meeting and uses its recording |
+| The meeting's own link | `https://zoom.us/j/8812345678?pwd=…`, `https://meet.google.com/qhv-rnzw-ktp`, a Teams join link | The app finds the bot MeetStream sent to that meeting and uses its recording |
 | MeetStream's download link for the recording | `https://<bucket>.s3.amazonaws.com/<bot id>/meeting_recording.mp4?X-Amz-…` | Downloaded directly; **works without a MeetStream key**. With a key, the bot's transcript is used; without one, it's transcribed locally. These links expire after about an hour, and an expired one is refused with that reason. |
 
 The first three need `MEETSTREAM_API_KEY`. You can also drop a recording file into the dashboard, which needs no MeetStream at all.

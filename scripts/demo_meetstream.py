@@ -12,7 +12,7 @@ meeting links are resolved.
 
 Then paste one of these into the dashboard:
     https://zoom.us/j/8812345678            recorded twice; the newest recording is used
-    https://meet.google.com/abc-defg-hij    the bot is still in the meeting (refused, with the reason)
+    https://meet.google.com/qhv-rnzw-ktp    the bot is still in the meeting (refused, with the reason)
     https://teams.microsoft.com/l/meetup-join/19%3ameeting_ABC%40thread.v2/0   bot was denied entry
 
 Like the real List Bots endpoint may, the list omits meeting links, so the app reads them
@@ -38,7 +38,7 @@ BOTS = {
     "5b6c7d8e-1f2a-4b3c-9d4e-5f6a7b8c9d0e": {"status": "Stopped", "platform": "Zoom", "created_at": "2026-10-21T16:00:00Z",
                                              "link": "https://zoom.us/j/8812345678"},
     "7d1e2f3a-4b5c-4d6e-8f9a-0b1c2d3e4f5a": {"status": "InMeeting", "platform": "GMeet", "created_at": "2026-11-03T09:00:00Z",
-                                             "link": "https://meet.google.com/abc-defg-hij"},
+                                             "link": "https://meet.google.com/qhv-rnzw-ktp"},
     "9a8b7c6d-5e4f-4a3b-2c1d-0e9f8a7b6c5d": {"status": "Denied", "platform": "Teams", "created_at": "2026-11-01T14:00:00Z",
                                              "link": "https://teams.microsoft.com/l/meetup-join/19%3ameeting_ABC%40thread.v2/0"},
 }

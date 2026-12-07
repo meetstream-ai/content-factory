@@ -118,7 +118,7 @@ UUID = "5b6c7d8e-1f2a-4b3c-9d4e-5f6a7b8c9d0e"
 
 @pytest.mark.parametrize("a,b", [
     ("https://zoom.us/j/1234567890?pwd=abc", "https://us02web.zoom.us/j/1234567890"),
-    ("https://meet.google.com/abc-defg-hij", "HTTPS://Meet.Google.com/abc-defg-hij/?authuser=1"),
+    ("https://meet.google.com/qhv-rnzw-ktp", "HTTPS://Meet.Google.com/qhv-rnzw-ktp/?authuser=1"),
     ("https://teams.microsoft.com/l/meetup-join/19%3ameeting_X%40thread.v2/0?context=1",
      "https://teams.microsoft.com/l/meetup-join/19:meeting_X@thread.v2/0"),
 ])
@@ -130,7 +130,7 @@ def test_classify_reference():
     assert classify_reference(UUID) == ("bot_id", UUID)
     assert classify_reference(f"https://app.meetstream.ai/bots/{UUID}?tab=video") == ("meetstream_url", UUID)
     assert classify_reference(f"https://api.meetstream.ai/api/v1/bots/{UUID}/detail")[1] == UUID
-    assert classify_reference("https://meet.google.com/abc-defg-hij")[0] == "meeting_link"
+    assert classify_reference("https://meet.google.com/qhv-rnzw-ktp")[0] == "meeting_link"
     with pytest.raises(RecordingLookupError, match="doesn't contain a bot id"):
         classify_reference("https://app.meetstream.ai/dashboard")
     with pytest.raises(RecordingLookupError, match="Not a MeetStream link"):
@@ -146,7 +146,7 @@ def bots_client(pages: list[dict], calls: list | None = None) -> MeetStreamClien
     return MeetStreamClient("k", transport=httpx.MockTransport(handler))
 
 
-LINK = "https://meet.google.com/abc-defg-hij"
+LINK = "https://meet.google.com/qhv-rnzw-ktp"
 
 
 def bot(bot_id, status, created, link=LINK):
